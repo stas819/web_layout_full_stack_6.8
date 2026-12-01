@@ -62,11 +62,11 @@ h1 {
 }
 
 #repairable-devices:checked ~ .tab-content .tab-content1 {
-    display: block;
+    display: flex;
 }
 
 #additional-services:checked ~ .tab-content .tab-content2 {
-    display: block;
+    display: flex;
 }
 
 #price:checked ~ .tab-content .tab-content3 {
@@ -214,6 +214,6 @@ input[type="checkbox"], input[type="radio"] {
 }
 }
 
-.content1, .content2 {
+/* .content1, .content2 {
     display: flex;
-}
+} */
