@@ -15,14 +15,14 @@
             <div class="navigation__icon">
                 <div class="navigation__icon--headerleft">
                     <img src="./images/burger.svg" alt="burger navigation icon" class="navigation__icon--burger">
-                    <img src="./images/divider.svg" alt="divider1">
+                    <img class="divider1" src="./images/divider.svg" alt="divider1">
                     <img src="./images/logo.svg" alt="cps logo" class="navigation__icon--logo">
                 </div>
               
                 <div class="navigation__icon--headerright">
-                    <img src="./images/call.svg" alt="call">
-                    <img src="./images/chat.svg" alt="chat">
-                    <img src="./images/profile.svg" alt="profile">
+                    <img class="call" src="./images/call.svg" alt="call">
+                    <img class="chat" src="./images/chat.svg" alt="chat">
+                    <img class="profile" src="./images/profile.svg" alt="profile">
                     <img src="./images/divider.svg" alt="divider2">
                     <img src="./images/repair.svg" alt="repair service" class="navigation__icon--repair">
                     <img src="./images/checkstatus.svg" alt="check status" class="navigation__icon--checkstatus">
@@ -35,7 +35,7 @@
 
     <main>
         <section class="content">
-            <div class="title">
+            <div class="content__title">
                 <span> </span>
                 <h1>Услуги и сервисы</h1>
             </div>
@@ -64,6 +64,7 @@
 <!-- табы начинаются тут -->
                 <div class="tab-content"> 
 
+                <div class="content1">
                     <div class="tab-content1">
                         Мы являемся авторизованным сервисным центром по ремонту техники Dell.
                         Только у нас вы можете отремонтировать свой ноутбук Dell с
@@ -72,16 +73,21 @@
                             <input type="checkbox" id="more1">
                             <label class="read-more1-label" for="more1">
                                 <img class="readmore-button" src="./images/expand.svg" alt="кнопка читать далее">
-                                Читать далее</label>
+                                <p>Читать далее</p></label>
 
                             <div class="hidden-text1">
                                 Тут будет распологаться дополнительный текст, который я скрою и которого не будет видно изначально.
                             </div>
                         </div>
                     </div>
+                    <div class="page-picture">
+                    <img src="./images/bottom picture.svg" alt="a page picture in the bottom">
+                    </div>
+                </div>
 
                     <!--  -->
 
+                <div class="content2"> 
                     <div class="tab-content2">
                         Предлагаем широкий спектр дополнительных услуг, которые помогут вам сэкономить время и получить максимальный комфорт. Индивидуальный подход, профессиональная поддержка и внимание к деталям на каждом этапе сотрудничества.
                         <div class="read-more2">
@@ -95,6 +101,10 @@
                             </div>
                         </div>
                     </div>
+                    <div class="page-picture">
+                    <img src="./images/bottom picture.svg" alt="a page picture in the bottom">
+                    </div>
+                </div>
 
                     <!--  -->
 
@@ -170,9 +180,10 @@
 
         </section>
 
-            <div class="page-picture">
+            <!-- <div class="page-picture">
                 <img src="./images/bottom picture.svg" alt="a page picture in the bottom">
-            </div>
+            </div> -->
+            <!-- картника раньше была тут, потом мы ее добавили под каждый таб, чтобы задать флекс -->
     </main>
 </body>
 </html>
