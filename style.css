@@ -1,119 +1,136 @@
-*{
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 @font-face {
-    font-family: TT lakes;
-    src: url('./TT\ lakes\ font/');
-    font-weight: 400;
+  font-family: TT lakes;
+  src: url("./TT\ lakes\ font/");
+  font-weight: 400;
 }
 
 body {
-    background: #f8f8f8;
-    font-family: TT lakes, sans-serif;
+  background: #f8f8f8;
+  font-family:
+    TT lakes,
+    sans-serif;
 }
 
 main {
-    font-family: inherit;
+  font-family: inherit;
 }
 
 .navigation__icon {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border: 16px;
-    padding: 16px 8px;
-    gap: 20px;
-    width: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 16px;
+  padding: 16px 8px;
+  gap: 20px;
+  width: auto;
 }
 
 header {
-    background-color: #ffffff;
+  background-color: #ffffff;
 }
 
 .content__title {
-    display: flex;
-    align-items: center;
-    gap: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
 
-.content__title span{
-    width: 4px;
-    height: 40px;
-    border-radius: 5px;
-    background-color: #41F6D7;
-    flex-shrink: 0;
-    border-radius: 0 5px 5px 0;
+.content__title span {
+  width: 4px;
+  height: 40px;
+  border-radius: 5px;
+  background-color: #41f6d7;
+  flex-shrink: 0;
+  border-radius: 0 5px 5px 0;
 }
 
 h1 {
-    font-size: 28px;
-    line-height: 40px;
-    margin: 0;
+  font-size: 28px;
+  line-height: 40px;
+  margin: 0;
 }
-
 
 /* ниже начинается работа с табами */
-.tab-content1, .tab-content2, .tab-content3, .tab-content4,
-.tab-content5, .tab-content6 {
-    display: none;
+.tab-content1-container,
+.tab-content2,
+.tab-content3,
+.tab-content4,
+.tab-content5,
+.tab-content6 {
+  display: none;
 }
 
-#repairable-devices:checked ~ .tab-content .tab-content1 {
-    display: flex;
+.tab-content1-container {
+    margin: 10px;
+}
+
+#repairable-devices:checked ~ .tab-content .tab-content1-container {
+  display: flex;
+  flex-direction: column;
 }
 
 #additional-services:checked ~ .tab-content .tab-content2 {
-    display: flex;
+  display: block;
 }
 
 #price:checked ~ .tab-content .tab-content3 {
-    display: block;
+  display: block;
 }
 
 #service-center-address:checked ~ .tab-content .tab-content4 {
-    display: block;
+  display: block;
 }
 
 #special-price:checked ~ .tab-content .tab-content5 {
-    display: block;
+  display: block;
 }
 
 #reviews:checked ~ .tab-content .tab-content6 {
-    display: block;
+  display: block;
 }
 
 #repairable-devices:checked ~ .tabs-buttons label[for="repairable-devices"],
 #additional-services:checked ~ .tabs-buttons label[for="additional-services"],
-#price:checked ~.tabs-buttons label[for='price'],
-#service-center-address:checked ~ .tabs-buttons label[for="service-center-address"],
+#price:checked ~ .tabs-buttons label[for="price"],
+#service-center-address:checked
+  ~ .tabs-buttons
+  label[for="service-center-address"],
 #special-price:checked ~ .tabs-buttons label[for="special-price"],
 #reviews:checked ~ .tabs-buttons label[for="reviews"] {
-    border: 2px solid #B8FFEC;
-    background-color: white;
+  border: 2px solid #b8ffec;
+  background-color: white;
 }
 
-.tabs-buttons label { 
-    color: #7E7E82;
-    border-radius: 6px;
-    padding: 8px 16px;
-    display: flex;
-    flex-direction: row;
+.tabs-buttons label {
+  color: #7e7e82;
+  border-radius: 6px;
+  padding: 8px 16px;
+  display: flex;
+  flex-direction: row;
 }
 
-.hidden-text1, .hidden-text2, .hidden-text3, .hidden-text4,
-.hidden-text5, .hidden-text6 {
-    display: none;
+.hidden-text1,
+.hidden-text2,
+.hidden-text3,
+.hidden-text4,
+.hidden-text5,
+.hidden-text6 {
+  display: none;
 }
 
-input[type="checkbox"], input[type="radio"] {
-    display: none;
+input[type="checkbox"],
+input[type="radio"] {
+  display: none;
 }
 
 .readmore-button {
-    margin-left: 10px;
+  margin-left: 10px;
 }
 
 #more1:checked ~ .hidden-text1,
@@ -122,98 +139,89 @@ input[type="checkbox"], input[type="radio"] {
 #more4:checked ~ .hidden-text4,
 #more5:checked ~ .hidden-text5,
 #more6:checked ~ .hidden-text6 {
-    display: block;
+  display: block;
 }
 
 .read-more1-label {
-    display: flex;
-    align-items: center;
+  display: flex;
+  align-items: center;
 }
 
 #more1:checked ~ .read-more1-label {
-    display: none;
+  display: none;
 }
 
 #more2:checked ~ .read-more2-label {
-    display: none;
+  display: none;
 }
 
 #more3:checked ~ .read-more3-label {
-    display: none;
+  display: none;
 }
 
 #more4:checked ~ .read-more4-label {
-    display: none;
+  display: none;
 }
 
 #more5:checked ~ .read-more5-label {
-    display: none;
+  display: none;
 }
 
-#more6:checked ~.read-more6-label {
-    display: none;
+#more6:checked ~ .read-more6-label {
+  display: none;
 }
 
 .tabs-container {
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
-    padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 24px 16px;
 }
 
 .tabs-buttons {
-    display: flex;
-    overflow-x: scroll;
-    white-space: nowrap;
+  display: flex;
+  overflow-x: scroll;
+  white-space: nowrap;
 }
 
-.content {
+/* .content {
     padding: 24px 0;
-}
+} */
 /* до этого момента стилизация табов */
 
-
 .page-picture {
-    width: 100%;
+  width: 100%;
 }
 
 .navigation {
-    margin-left: auto;
+  margin-left: auto;
 }
 
 .navigation__icon--headerleft,
 .navigation__icon--headerright {
-    display: flex;
-    align-items: center;
-    gap: 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
 }
 
 .page-picture img {
-    display: block;
-    width: 100%;
-    height: auto;
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 /* теперь начинаем адаптивную верстку */
-@media(max-width: 701px) {
-    .navigation__icon--headerleft .divider1 {
-        display: none;
-    }
-    .navigation__icon--headerright .call,
-    .navigation__icon--headerright .chat,
-    .navigation__icon--headerright .profile {
-        display: none;
-    }
+.navigation__icon--headerleft .divider1 {
+  display: none;
+}
+.navigation__icon--headerright .call,
+.navigation__icon--headerright .chat,
+.navigation__icon--headerright .profile {
+  display: none;
 }
 
-@media(min-width: 701px) and (max-width: 1119px) {
-    .page-picture {
-        display: flex;
-        flex-direction: row;
-        justify-content: flex-end;    
+@media (min-width: 701px) {
+  .tab-content1-container {
+    flex-direction: row !important;
+  }
 }
-}
-
-/* .content1, .content2 {
-    display: flex;
-} */

@@ -1,191 +1,244 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>cps</title>
-    <link rel="stylesheet" href="./style.css">
-</head>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
 
-
-
-<body>
+  <body>
     <header class="header">
-        <nav class="navigation">
-            <div class="navigation__icon">
-                <div class="navigation__icon--headerleft">
-                    <img src="./images/burger.svg" alt="burger navigation icon" class="navigation__icon--burger">
-                    <img class="divider1" src="./images/divider.svg" alt="divider1">
-                    <img src="./images/logo.svg" alt="cps logo" class="navigation__icon--logo">
-                </div>
-              
-                <div class="navigation__icon--headerright">
-                    <img class="call" src="./images/call.svg" alt="call">
-                    <img class="chat" src="./images/chat.svg" alt="chat">
-                    <img class="profile" src="./images/profile.svg" alt="profile">
-                    <img src="./images/divider.svg" alt="divider2">
-                    <img src="./images/repair.svg" alt="repair service" class="navigation__icon--repair">
-                    <img src="./images/checkstatus.svg" alt="check status" class="navigation__icon--checkstatus">
-                </div>
-            </div>
-        </nav>
+      <nav class="navigation">
+        <div class="navigation__icon">
+          <div class="navigation__icon--headerleft">
+            <img
+              src="./images/burger.svg"
+              alt="burger navigation icon"
+              class="navigation__icon--burger"
+            />
+            <img class="divider1" src="./images/divider.svg" alt="divider1" />
+            <img
+              src="./images/logo.svg"
+              alt="cps logo"
+              class="navigation__icon--logo"
+            />
+          </div>
+
+          <div class="navigation__icon--headerright">
+            <img class="call" src="./images/call.svg" alt="call" />
+            <img class="chat" src="./images/chat.svg" alt="chat" />
+            <img class="profile" src="./images/profile.svg" alt="profile" />
+            <img src="./images/divider.svg" alt="divider2" />
+            <img
+              src="./images/repair.svg"
+              alt="repair service"
+              class="navigation__icon--repair"
+            />
+            <img
+              src="./images/checkstatus.svg"
+              alt="check status"
+              class="navigation__icon--checkstatus"
+            />
+          </div>
+        </div>
+      </nav>
     </header>
 
-
-
     <main>
+      <div class="main-page">
         <section class="content">
-            <div class="content__title">
-                <span> </span>
-                <h1>Услуги и сервисы</h1>
+          <div class="content__title">
+            <span> </span>
+            <h1>Услуги и сервисы</h1>
+          </div>
+
+          <!-- главный контейнер начинается тут -->
+          <div class="tabs-container">
+            <input type="radio" name="tabs" id="repairable-devices" checked />
+            <input type="radio" name="tabs" id="additional-services" />
+            <input type="radio" name="tabs" id="price" />
+            <input type="radio" name="tabs" id="service-center-address" />
+            <input type="radio" name="tabs" id="special-price" />
+            <input type="radio" name="tabs" id="reviews" />
+
+            <div class="tabs-buttons">
+              <label for="repairable-devices">Ремонтируемые устройства</label>
+              <label for="additional-services">Дополнительные услуги</label>
+              <label for="price">Цены на услуги</label>
+              <label for="service-center-address"
+                >Адреса сервисных центров</label
+              >
+              <label for="special-price">Специальные цены</label>
+              <label for="reviews">Отзывы</label>
             </div>
 
+            <!-- табы начинаются тут -->
+            <div class="tab-content">
+              <div class="tab-content1-container">
+                <div class="tab-content1">
+                  <p>
+                    Мы являемся авторизованным сервисным центром по ремонту
+                    техники Dell. Только у нас вы можете отремонтировать свой
+                    ноутбук Dell с официальной гарантией производителя.
+                  </p>
+                  <div class="read-more1">
+                    <input type="checkbox" id="more1" />
+                    <label class="read-more1-label" for="more1">
+                      <img
+                        class="readmore-button"
+                        src="./images/expand.svg"
+                        alt="кнопка читать далее"
+                      />
+                      <p>Читать далее</p></label
+                    >
 
-<!-- главный контейнер начинается тут -->
-            <div class="tabs-container">
-                    <input type="radio" name="tabs" id="repairable-devices" checked>
-                    <input type="radio" name="tabs" id="additional-services">
-                    <input type="radio" name="tabs" id="price">
-                    <input type="radio" name="tabs" id="service-center-address">
-                    <input type="radio" name="tabs" id="special-price">
-                    <input type="radio" name="tabs" id="reviews">
-
-
-                <div class="tabs-buttons">
-                    <label for="repairable-devices">Ремонтируемые устройства</label>
-                    <label for="additional-services">Дополнительные услуги</label>
-                    <label for="price">Цены на услуги</label>
-                    <label for="service-center-address">Адреса сервисных центров</label>
-                    <label for="special-price">Специальные цены</label>
-                    <label for="reviews">Отзывы</label>
+                    <div class="hidden-text1">
+                      Тут будет распологаться дополнительный текст, который я
+                      скрою и которого не будет видно изначально.
+                    </div>
+                  </div>
                 </div>
 
-
-<!-- табы начинаются тут -->
-                <div class="tab-content"> 
-
-                <div class="content1">
-                    <div class="tab-content1">
-                        Мы являемся авторизованным сервисным центром по ремонту техники Dell.
-                        Только у нас вы можете отремонтировать свой ноутбук Dell с
-                        официальной гарантией производителя.
-                        <div class="read-more1">
-                            <input type="checkbox" id="more1">
-                            <label class="read-more1-label" for="more1">
-                                <img class="readmore-button" src="./images/expand.svg" alt="кнопка читать далее">
-                                <p>Читать далее</p></label>
-
-                            <div class="hidden-text1">
-                                Тут будет распологаться дополнительный текст, который я скрою и которого не будет видно изначально.
-                            </div>
-                        </div>
-
-                        <div class="page-picture">
-                        <img src="./images/bottom picture.svg" alt="a page picture in the bottom">
-                        </div>
-                    </div>
+                <div class="page-picture">
+                  <img
+                    src="./images/bottom picture.svg"
+                    alt="a page picture in the bottom"
+                  />
                 </div>
+              </div>
 
-                    <!--  -->
+              <!--  -->
 
-                <div class="content2"> 
-                    <div class="tab-content2">
-                        Предлагаем широкий спектр дополнительных услуг, которые помогут вам сэкономить время и получить максимальный комфорт. Индивидуальный подход, профессиональная поддержка и внимание к деталям на каждом этапе сотрудничества.
-                        <div class="read-more2">
-                            <input type="checkbox" id="more2">
-                            <label class="read-more2-label" for="more2">
-                                <img class="readmore-button" src="./images/expand.svg" alt="кнопка читать далее">
-                                Читать далее</label>
+              <div class="tab-content2">
+                Предлагаем широкий спектр дополнительных услуг, которые помогут
+                вам сэкономить время и получить максимальный комфорт.
+                Индивидуальный подход, профессиональная поддержка и внимание к
+                деталям на каждом этапе сотрудничества.
+                <div class="read-more2">
+                  <input type="checkbox" id="more2" />
+                  <label class="read-more2-label" for="more2">
+                    <img
+                      class="readmore-button"
+                      src="./images/expand.svg"
+                      alt="кнопка читать далее"
+                    />
+                    Читать далее</label
+                  >
 
-                            <div class="hidden-text2">
-                                Ознакомьтесь с нашими дополнительными услугами и выберите подходящие решения для ваших задач.
-                            </div>
-                        </div>
-
-                        <div class="page-picture">
-                        <img src="./images/bottom picture.svg" alt="a page picture in the bottom">
-                        </div>
-                    </div>
+                  <div class="hidden-text2">
+                    Ознакомьтесь с нашими дополнительными услугами и выберите
+                    подходящие решения для ваших задач.
+                  </div>
                 </div>
+              </div>
 
-                    <!--  -->
+              <!--  -->
 
-                    <div class="tab-content3">
-                        Здесь вы можете ознакомиться со стоимостью наших услуг и выбрать подходящий вариант. Мы предлагаем прозрачные цены без скрытых платежей и дополнительных условий. Ознакомьтесь с доступными предложениями и найдите оптимальное решение для своих задач.
-                        <div class="read-more3">
-                            <input type="checkbox" id="more3">
-                            <label class="read-more3-label" for="more3">
-                                <img class="readmore-button" src="./images/expand.svg" alt="кнопка читать далее">
-                                Читать далее
-                            </label>
+              <div class="tab-content3">
+                Здесь вы можете ознакомиться со стоимостью наших услуг и выбрать
+                подходящий вариант. Мы предлагаем прозрачные цены без скрытых
+                платежей и дополнительных условий. Ознакомьтесь с доступными
+                предложениями и найдите оптимальное решение для своих задач.
+                <div class="read-more3">
+                  <input type="checkbox" id="more3" />
+                  <label class="read-more3-label" for="more3">
+                    <img
+                      class="readmore-button"
+                      src="./images/expand.svg"
+                      alt="кнопка читать далее"
+                    />
+                    Читать далее
+                  </label>
 
-                            <div class="hidden-text3">
-                                Стоимость услуг зависит от выбранного пакета и объёма работ. Свяжитесь с нами, чтобы получить подробную консультацию и подобрать подходящий вариант.
-                            </div>
-                        </div>
-                    </div>
-
-                    <!--  -->
-
-                    <div class="tab-content4">
-                        На этой странице вы найдёте адреса наших сервисных центров и сможете выбрать наиболее удобное для вас расположение. Ознакомьтесь с контактной информацией, графиком работы и доступными способами связи.            <div class="read-more4">
-                            <input type="checkbox" id="more4">
-                            <label class="read-more4-label" for="more4">
-                                <img class="readmore-button" src="./images/expand.svg" alt="кнопка читать далее">
-                                Читать далее
-                            </label>
-
-                            <div class="hidden-text4">
-                        Выберите ближайший к вам сервисный центр, чтобы узнать его точный адрес и график работы. При необходимости свяжитесь с нами для уточнения деталей.              </div>
-                        </div>
-                    </div>
-
-                    <!--  -->
-
-                    <div class="tab-content5">
-                        В этом разделе представлены специальные предложения и выгодные цены на наши услуги. Следите за актуальными акциями и воспользуйтесь возможностью получить качественный сервис на особых условиях. Мы регулярно обновляем предложения, чтобы сделать наши услуги ещё доступнее.                    
-                            <input type="checkbox" id="more5">
-                            <label class="read-more5-label" for="more5">
-                                <img class="readmore-button" src="./images/expand.svg" alt="кнопка читать далее">
-                                Читать далее
-                            </label>
-
-                            <div class="hidden-text5">
-                        Узнайте больше о действующих специальных предложениях и условиях их получения. Количество предложений и срок их действия могут быть ограничены.                      
-                            </div>
-                    </div>
-
-                    <!--  -->
-
-                    <div class="tab-content6">
-                        1. Александр:
-                        «Отличный продукт! Удобен в использовании, работает стабильно и полностью оправдывает ожидания. Покупкой остался доволен».
-                        2. Дмитрий:
-                        «Хорошее качество и простота в эксплуатации. Продукт полностью соответствует описанию.»                           
-                            <input type="checkbox" id="more6">
-                            <label class="read-more6-label" for="more6">
-                                <img class="readmore-button" src="./images/expand.svg" alt="кнопка читать далее">
-                                Читать далее
-                            </label>
-
-                            <div class="hidden-text6">
-                        Максим:
-                        «Пользуюсь продуктом уже несколько месяцев. Всё работает отлично, качество на высоте. Приятно удивлён результатом!»                  
-                            </div>
-                    </div>
-
+                  <div class="hidden-text3">
+                    Стоимость услуг зависит от выбранного пакета и объёма работ.
+                    Свяжитесь с нами, чтобы получить подробную консультацию и
+                    подобрать подходящий вариант.
+                  </div>
                 </div>
-<!-- табы заканчиваются тут -->
+              </div>
 
+              <!--  -->
+
+              <div class="tab-content4">
+                На этой странице вы найдёте адреса наших сервисных центров и
+                сможете выбрать наиболее удобное для вас расположение.
+                Ознакомьтесь с контактной информацией, графиком работы и
+                доступными способами связи.
+                <div class="read-more4">
+                  <input type="checkbox" id="more4" />
+                  <label class="read-more4-label" for="more4">
+                    <img
+                      class="readmore-button"
+                      src="./images/expand.svg"
+                      alt="кнопка читать далее"
+                    />
+                    Читать далее
+                  </label>
+
+                  <div class="hidden-text4">
+                    Выберите ближайший к вам сервисный центр, чтобы узнать его
+                    точный адрес и график работы. При необходимости свяжитесь с
+                    нами для уточнения деталей.
+                  </div>
+                </div>
+              </div>
+
+              <!--  -->
+
+              <div class="tab-content5">
+                В этом разделе представлены специальные предложения и выгодные
+                цены на наши услуги. Следите за актуальными акциями и
+                воспользуйтесь возможностью получить качественный сервис на
+                особых условиях. Мы регулярно обновляем предложения, чтобы
+                сделать наши услуги ещё доступнее.
+                <input type="checkbox" id="more5" />
+                <label class="read-more5-label" for="more5">
+                  <img
+                    class="readmore-button"
+                    src="./images/expand.svg"
+                    alt="кнопка читать далее"
+                  />
+                  Читать далее
+                </label>
+
+                <div class="hidden-text5">
+                  Узнайте больше о действующих специальных предложениях и
+                  условиях их получения. Количество предложений и срок их
+                  действия могут быть ограничены.
+                </div>
+              </div>
+
+              <!--  -->
+
+              <div class="tab-content6">
+                1. Александр: «Отличный продукт! Удобен в использовании,
+                работает стабильно и полностью оправдывает ожидания. Покупкой
+                остался доволен». 2. Дмитрий: «Хорошее качество и простота в
+                эксплуатации. Продукт полностью соответствует описанию.»
+                <input type="checkbox" id="more6" />
+                <label class="read-more6-label" for="more6">
+                  <img
+                    class="readmore-button"
+                    src="./images/expand.svg"
+                    alt="кнопка читать далее"
+                  />
+                  Читать далее
+                </label>
+
+                <div class="hidden-text6">
+                  Максим: «Пользуюсь продуктом уже несколько месяцев. Всё
+                  работает отлично, качество на высоте. Приятно удивлён
+                  результатом!»
+                </div>
+              </div>
             </div>
-<!-- главный контейнер заканчивается тут -->
-
+            <!-- табы заканчиваются тут -->
+          </div>
+          <!-- главный контейнер заканчивается тут -->
         </section>
-
-            <!-- <div class="page-picture">
-                <img src="./images/bottom picture.svg" alt="a page picture in the bottom">
-            </div> -->
-            <!-- картника раньше была тут, потом мы ее добавили под каждый таб, чтобы задать флекс -->
+      </div>
     </main>
-</body>
+  </body>
 </html>
