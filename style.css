@@ -58,16 +58,21 @@ h1 {
 
 /* ниже начинается работа с табами */
 .tab-content1-container,
-.tab-content2,
-.tab-content3,
-.tab-content4,
-.tab-content5,
-.tab-content6 {
+.tab-content2-container,
+.tab-content3-container,
+.tab-content4-container,
+.tab-content5-container,
+.tab-content6-container {
   display: none;
 }
 
-.tab-content1-container {
-    margin: 10px;
+.tab-content1-container,
+.tab-content2-container,
+.tab-content3-container,
+.tab-content4-container,
+.tab-content5-container,
+.tab-content6-container {
+  gap: 48px;
 }
 
 #repairable-devices:checked ~ .tab-content .tab-content1-container {
@@ -75,24 +80,29 @@ h1 {
   flex-direction: column;
 }
 
-#additional-services:checked ~ .tab-content .tab-content2 {
-  display: block;
+#additional-services:checked ~ .tab-content .tab-content2-container {
+  display: flex;
+  flex-direction: column;
 }
 
-#price:checked ~ .tab-content .tab-content3 {
-  display: block;
+#price:checked ~ .tab-content .tab-content3-container {
+  display: flex;
+  flex-direction: column;
 }
 
-#service-center-address:checked ~ .tab-content .tab-content4 {
-  display: block;
+#service-center-address:checked ~ .tab-content .tab-content4-container {
+  display: flex;
+  flex-direction: column;
 }
 
-#special-price:checked ~ .tab-content .tab-content5 {
-  display: block;
+#special-price:checked ~ .tab-content .tab-content5-container {
+  display: flex;
+  flex-direction: column;
 }
 
-#reviews:checked ~ .tab-content .tab-content6 {
-  display: block;
+#reviews:checked ~ .tab-content .tab-content6-container {
+  display: flex;
+  flex-direction: column;
 }
 
 #repairable-devices:checked ~ .tabs-buttons label[for="repairable-devices"],
@@ -221,7 +231,12 @@ input[type="radio"] {
 }
 
 @media (min-width: 701px) {
-  .tab-content1-container {
+  .tab-content1-container,
+  .tab-content2-container,
+  .tab-content3-container,
+  .tab-content4-container,
+  .tab-content5-container,
+  .tab-content6-container {
     flex-direction: row !important;
   }
 }
