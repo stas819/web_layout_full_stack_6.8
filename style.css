@@ -240,3 +240,40 @@ input[type="radio"] {
     flex-direction: row !important;
   }
 }
+
+@media (min-width: 701px) {
+  .navigation__icon--headerleft,
+  .navigation__icon--headerright {
+    display: flex;
+  }
+}
+
+@media (min-width: 1120px) {
+  header {
+    display: none;
+  }
+}
+
+.PC-mode {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.content__button {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  font-weight: 500;
+}
+
+button {
+  border: none;
+  background-color: #f8f8f8;
+}
+
+.submit-button,
+.checkstatus-button {
+  display: flex;
+  align-items: center;
+}
