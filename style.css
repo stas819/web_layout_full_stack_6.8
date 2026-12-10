@@ -239,12 +239,12 @@ input[type="radio"] {
   .tab-content6-container {
     flex-direction: row !important;
   }
-}
 
-@media (min-width: 701px) {
-  .navigation__icon--headerleft,
-  .navigation__icon--headerright {
-    display: flex;
+  .navigation__icon--headerleft .divider1,
+  .navigation__icon--headerright .call,
+  .navigation__icon--headerright .chat,
+  .navigation__icon--headerright .profile {
+    display: block;
   }
 }
 
@@ -254,17 +254,20 @@ input[type="radio"] {
   }
 }
 
+/* ниже идет адаптивная верстка к ПК */
 .PC-mode {
   display: flex;
   justify-content: space-between;
-  align-items: center;
 }
 
 .content__button {
   display: flex;
-  align-items: center;
   gap: 32px;
   font-weight: 500;
+}
+
+.content__button span {
+  padding-right: 8px;
 }
 
 button {
@@ -272,8 +275,23 @@ button {
   background-color: #f8f8f8;
 }
 
+button:hover {
+  cursor: pointer;
+}
+
 .submit-button,
 .checkstatus-button {
   display: flex;
   align-items: center;
+}
+
+/* cоотнош текста и картинки (ширина)*/
+.tab-content1,
+.tab-content2,
+.tab-content3,
+.tab-content4,
+.tab-content5,
+.tab-content6,
+.page-picture {
+  flex: 1 1 0;
 }
