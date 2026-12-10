@@ -230,6 +230,7 @@ input[type="radio"] {
   display: none;
 }
 
+/* media queries starts here */
 @media (min-width: 701px) {
   .tab-content1-container,
   .tab-content2-container,
@@ -248,42 +249,55 @@ input[type="radio"] {
   }
 }
 
-@media (min-width: 1120px) {
+.PC-mode .content__button {
+  display: none;
+}
+
+@media (min-width: 1024px) {
   header {
     display: none;
   }
-}
 
-/* ниже идет адаптивная верстка к ПК */
-.PC-mode {
-  display: flex;
-  justify-content: space-between;
-}
+  .PC-mode {
+    display: flex;
+    justify-content: space-between;
+  }
+  .PC-mode .content__button {
+    display: flex;
+  }
 
-.content__button {
-  display: flex;
-  gap: 32px;
-  font-weight: 500;
-}
+  .content__button {
+    display: flex;
+    gap: 32px;
+    font-weight: 500;
+  }
 
-.content__button span {
-  padding-right: 8px;
-}
+  .content__button span {
+    padding-right: 8px;
+  }
 
-button {
-  border: none;
-  background-color: #f8f8f8;
-}
+  button {
+    border: none;
+    background-color: #f8f8f8;
+  }
 
-button:hover {
-  cursor: pointer;
-}
+  button:hover {
+    cursor: pointer;
+  }
 
-.submit-button,
-.checkstatus-button {
-  display: flex;
-  align-items: center;
+  .submit-button,
+  .checkstatus-button {
+    display: flex;
+    align-items: center;
+  }
+
+  .tabs-buttons {
+    overflow: visible;
+    display: flex;
+    flex-wrap: wrap;
+  }
 }
+/* media queries ended */
 
 /* cоотнош текста и картинки (ширина)*/
 .tab-content1,
