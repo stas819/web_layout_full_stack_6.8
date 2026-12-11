@@ -299,6 +299,10 @@ input[type="radio"] {
     display: flex;
     flex-wrap: wrap;
   }
+
+  .content__title {
+    margin-top: 42px;
+  }
 }
 /* media queries ended */
 
@@ -312,3 +316,4 @@ input[type="radio"] {
 .page-picture {
   flex: 1 1 0;
 }
+
